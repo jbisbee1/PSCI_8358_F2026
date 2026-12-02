@@ -291,7 +291,7 @@ WEEKS = [
          central="",
          concepts=[],
          app=None,
-         note="Replication Problem Set 5 due. Students workshop their independent causal audits (peer review structured as a mock journal-review process)."),
+         note="Students workshop their independent causal audits (peer review structured as a mock journal-review process)."),
     dict(n=16, date="2026-12-09", title="Causal Audit Defenses",
          central="",
          concepts=[],
