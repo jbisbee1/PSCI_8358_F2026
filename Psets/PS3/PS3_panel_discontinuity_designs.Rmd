@@ -53,7 +53,7 @@ You will probably want the following packages. You may substitute others if you 
 
 - **Part I:** `fixest`, `bacondecomp`, `did` (Callaway–Sant'Anna). Optional: `HonestDiD`.
 - **Part II:** `tidysynth` or `Synth`. Optional: `augsynth` (installed from GitHub, not CRAN).
-- **Part III:** `rdrobust`, `rddensity`. Optional: `rdlocrand`.
+- **Part III:** `rdrobust` (version 4.0 or later), `rddensity`. Optional: `rdlocrand`. Older versions of `rdrobust` ship a stripped-down `rdrobust_RDsenate` with only `margin` and `vote`. If you don't see the covariates, run `install.packages("rdrobust")` and restart R.
 
 ## General submission requirements
 
