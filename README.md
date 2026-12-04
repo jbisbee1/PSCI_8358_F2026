@@ -414,7 +414,9 @@ The final project is an **independent causal audit** of a published observationa
 
 ## December 2 — Causal Audit Workshop
 
-<!-- MATERIALS:15 --><!-- /MATERIALS:15 -->
+<!-- MATERIALS:15 -->
+<div class="readings"><strong>Materials:</strong><ul><li><a href="https://www.jamesbisbee.com/PSCI_8358_F2026/Lectures/lecture13/lecture13_audit_workshop_questions.html">Causal Audit Workshop: Referee Questions</a></li></ul></div>
+<!-- /MATERIALS:15 -->
 
 <!-- READINGS:15 --><!-- /READINGS:15 -->
 

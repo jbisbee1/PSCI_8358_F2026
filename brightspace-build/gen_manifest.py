@@ -255,7 +255,7 @@ WEEKS = [
                     "Cohort/event-specific treatment effects", "Sun–Abraham and Callaway–Sant'Anna approaches",
                     "Covariate adjustment", "Modern event-study estimation"],
          app="Reproduce a published TWFE result, diagnose the comparisons underlying it, and re-estimate the effect using a modern staggered-adoption estimator.",
-         note="Replication Problem Set 2B due. Replication Problem Set 3 assigned: Difference-in-differences. Optional technical extension: weighting representations of TWFE estimators."),
+         note="Replication Problem Set 2B due. Optional technical extension: weighting representations of TWFE estimators."),
     dict(n=10, date="2026-10-28", title="Synthetic Control",
          central="When can a weighted combination of untreated units provide a credible counterfactual?",
          concepts=["Comparative case-study logic", "Identification in synthetic-control designs",
@@ -269,7 +269,7 @@ WEEKS = [
          concepts=["Sharp regression discontinuity", "Potential-outcomes interpretation", "Continuity assumptions",
                     "Local causal estimands", "Parametric versus local-polynomial estimation", "Bandwidth selection",
                     "Robust bias-corrected inference", "Graphical presentation of RD evidence"],
-         app=None, note="Replication Problem Set 3 due. Replication Problem Set 4 assigned: Synthetic control and panel counterfactuals."),
+         app=None, note=None),
     dict(n=12, date="2026-11-11", title="Regression Discontinuity II: Diagnostics and Extensions",
          central="",
          concepts=["Manipulation and sorting", "Covariate continuity", "Placebo cutoffs and placebo outcomes",
@@ -284,7 +284,7 @@ WEEKS = [
                     "Specification robustness versus identification robustness",
                     "Sensitivity analysis across canonical designs", "Combining evidence from different identification strategies"],
          app=None,
-         note="Replication Problem Set 4 due. Replication Problem Set 5 assigned: Regression discontinuity. Workshop: students receive several short empirical research scenarios and must select and defend an identification strategy—or explain why none of the canonical designs supports a credible causal claim. Independent Causal Audit assigned."),
+         note="Replication Problem Set 3 assigned: Panel and discontinuity designs (dealer's choice: difference-in-differences, synthetic control, or regression discontinuity). Workshop: students receive several short empirical research scenarios and must select and defend an identification strategy—or explain why none of the canonical designs supports a credible causal claim. Independent Causal Audit assigned."),
     dict(n=14, date="2026-11-25", title="No Class / Thanksgiving Break",
          central="", concepts=[], app=None, note=None),
     dict(n=15, date="2026-12-02", title="Causal Audit Workshop",
@@ -296,7 +296,7 @@ WEEKS = [
          central="",
          concepts=[],
          app=None,
-         note="Students present and orally defend their independent causal audits. The defense emphasizes methodological judgment: why the original design does or does not identify its claimed effect, defense of reanalysis choices, and how strongly the evidence supports the original causal claim."),
+         note="Replication Problem Set 3 due. Students present and orally defend their independent causal audits. The defense emphasizes methodological judgment: why the original design does or does not identify its claimed effect, defense of reanalysis choices, and how strongly the evidence supports the original causal claim."),
 ]
 
 

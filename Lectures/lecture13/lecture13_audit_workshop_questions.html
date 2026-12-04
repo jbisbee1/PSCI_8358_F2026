@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Causal Audit Workshop</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+/* One slide per screen; scroll, or use arrow keys / space. */
+html { scroll-snap-type: y mandatory; }
+body { margin: 0; background: #FAF9F6; color: #1E1E1E; font-family: "Source Serif 4", Georgia, serif; }
+section {
+  min-height: 100vh; box-sizing: border-box; scroll-snap-align: start;
+  padding: 8vh 8vw; display: flex; flex-direction: column; justify-content: center;
+  border-bottom: 1px solid #E4E1DA;
+}
+h1 { font-size: clamp(40px, 5.5vw, 96px); font-weight: 600; line-height: 1.1; margin: 0; }
+h2 { font-size: clamp(32px, 3.8vw, 64px); font-weight: 600; line-height: 1.15; margin: 0 0 4vh; }
+p, ol { font-size: clamp(20px, 2.2vw, 40px); line-height: 1.4; max-width: 80vw; }
+p { margin: 0 0 3vh; }
+.sub { color: #555; }
+ol { padding-left: 1.4em; margin: 0; }
+li { margin-bottom: 2.4vh; }
+@media print { html { scroll-snap-type: none; } section { min-height: auto; page-break-after: always; border: 0; } }
+</style>
+</head>
+<body>
+
+<section>
+<h1>Causal audit workshop</h1>
+<p class="sub" style="margin-top:4vh">PSCI 8358 · December 2</p>
+<p class="sub">Some questions to put to one another before next week’s defenses.</p>
+</section>
+
+<section>
+<h2>How today works</h2>
+<p>Get into threes. One of you is the author and the other two are referees; swap until everyone has had a turn.</p>
+<p class="sub">Referees, jot down your main concern, a lesser concern, and what you would tell the editor. Authors, try answering without the laptop open, since that is roughly what next week will feel like.</p>
+</section>
+
+<section>
+<h2>The claim and the estimand</h2>
+<ol>
+<li>What is the paper’s causal claim, in a sentence?</li>
+<li>What is the estimand (ATE, ATT, LATE, something else), and for whom?</li>
+<li>Does the headline number actually estimate that, or something a bit narrower?</li>
+</ol>
+</section>
+
+<section>
+<h2>Identification</h2>
+<ol>
+<li>Where does the variation in treatment come from? Who or what decided who got treated?</li>
+<li>Which assumption matters most, and is any part of it testable?</li>
+<li>Can you sketch the DAG? Which arrow are you least comfortable leaving out?</li>
+<li>Is there a confounder, bad control, or exclusion problem the authors don’t deal with?</li>
+</ol>
+</section>
+
+<section>
+<h2>Estimation and inference</h2>
+<ol>
+<li>Does the estimator recover the estimand under those assumptions? (Staggered TWFE, bandwidth choice, a weak first stage, and so on.)</li>
+<li>Is your main concern about identification, or about estimation and inference?</li>
+<li>Are the standard errors clustered at the level where treatment was assigned?</li>
+</ol>
+</section>
+
+<section>
+<h2>Diagnostics and reanalysis</h2>
+<ol>
+<li>Which diagnostic speaks most directly to your main concern, and what did it show?</li>
+<li>Why this reanalysis? What result would have changed your mind?</li>
+<li>If the estimate moves, how much should we make of that?</li>
+<li>If you could run one more analysis, what would it be?</li>
+</ol>
+</section>
+
+<section>
+<h2>Your conclusion</h2>
+<ol>
+<li>What is the strongest causal claim you think the evidence supports?</li>
+<li>As a referee, what would you recommend to the editor, and why?</li>
+<li>What is the best reply the authors could make to your main criticism?</li>
+</ol>
+</section>
+
+<script>
+(function () {
+  var slides = Array.prototype.slice.call(document.querySelectorAll('section'));
+  function current() {
+    var y = window.scrollY + window.innerHeight / 3, i = 0;
+    slides.forEach(function (s, k) { if (s.offsetTop <= y) i = k; });
+    return i;
+  }
+  document.addEventListener('keydown', function (e) {
+    var next = { ArrowRight: 1, ArrowDown: 1, PageDown: 1, ' ': 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1 }[e.key];
+    if (!next) return;
+    e.preventDefault();
+    var i = Math.max(0, Math.min(slides.length - 1, current() + next));
+    slides[i].scrollIntoView({ behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
